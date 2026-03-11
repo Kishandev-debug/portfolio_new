@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kishan Kumar Rana | Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="logo">K<span>R</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-btns">
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+        <div class="hamburger">
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h4 class="greeting">Hello, I'm</h4>
+        <h1 class="name">Kishan Kumar Rana</h1>
+        <div class="dynamic-text">
+          <span class="text"></span>
+          <span class="cursor"></span>
+        </div>
+        <p class="summary">
+          Full-Stack Developer & AI/ML Enthusiast creating innovative solutions
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="profile-circle"></div>
+        <div class="tech-icons">
+          <div class="icon python"><i class="fab fa-python"></i></div>
+          <div class="icon java"><i class="fab fa-java"></i></div>
+          <div class="icon react"><i class="fab fa-react"></i></div>
+          <div class="icon aws"><i class="fab fa-aws"></i></div>
+          <div class="icon database"><i class="fas fa-database"></i></div>
+          <div class="icon robot"><i class="fas fa-robot"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="section-header">
+        <h2>About <span>Me</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Professional Journey</h3>
+          <p>
+            Motivated software developer with a strong foundation in full-stack
+            development and artificial intelligence. Currently pursuing MCA from
+            Amity University Jharkhand with a CGPA of 8.30.
+          </p>
+          <p>
+            I specialize in building scalable applications using Java, Python,
+            and modern web technologies. Passionate about solving complex
+            problems through innovative software solutions.
+          </p>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <i class="fas fa-graduation-cap"></i>
+              <h4>Education</h4>
+              <p>MCA: Amity University (8.30 CGPA)</p>
+              <p>BCA: Vinoba Bhave University (7.17 CGPA)</p>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-code"></i>
+              <h4>Specialization</h4>
+              <p>Full-Stack Development</p>
+              <p>AI/ML Solutions</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn primary">Hire Me</a>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <div class="stat-info">
+              <h3>12+</h3>
+              <p>Projects</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-code-branch"></i>
+            </div>
+            <div class="stat-info">
+              <h3>5000+</h3>
+              <p>Lines of Code</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <div class="stat-info">
+              <h3>3</h3>
+              <p>Internships</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="section-header">
+        <h2>My <span>Skills</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="skills-container">
+        <div class="skill-category">
+          <h3><i class="fas fa-laptop-code"></i> Programming Languages</h3>
+          <div class="skill-bars">
+            <div class="bar" data-percent="90">
+              <div class="progress">
+                <span class="programming">Java</span>
+              </div>
+              <div class="percent">90%</div>
+            </div>
+            <div class="bar" data-percent="85">
+              <div class="progress">
+                <span class="programming">Python</span>
+              </div>
+              <div class="percent">85%</div>
+            </div>
+            <div class="bar" data-percent="75">
+              <div class="progress">
+                <span class="programming">C++</span>
+              </div>
+              <div class="percent">75%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+          <div class="skill-bars">
+            <div class="bar" data-percent="85">
+              <div class="progress">
+                <span>React</span>
+              </div>
+              <div class="percent">85%</div>
+            </div>
+            <div class="bar" data-percent="80">
+              <div class="progress">
+                <span>Spring Boot</span>
+              </div>
+              <div class="percent">80%</div>
+            </div>
+            <div class="bar" data-percent="90">
+              <div class="progress">
+                <span>JavaScript</span>
+              </div>
+              <div class="percent">90%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-brain"></i> AI/ML Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">PySpark</span>
+            <span class="tag">Hugging Face</span>
+            <span class="tag">matplotlib</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-database"></i> Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">Oracle</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <div class="section-header">
+        <h2>Work <span>Experience</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">June 2025 - Present</div>
+          <div class="timeline-content">
+            <h3>AI/ML Engineer Intern</h3>
+            <h4>366Pi Technologies</h4>
+            <ul>
+              <li>
+                Designed, trained, and deployed ML models using Python libraries
+                like pandas, NumPy, scikit-learn, and PySpark
+              </li>
+              <li>
+                Collaborated on AI-powered chatbot and text generation systems
+                using Hugging Face Transformers
+              </li>
+              <li>
+                Optimized model performance for real-time inference applications
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">April 2024 - June 2024</div>
+          <div class="timeline-content">
+            <h3>SDE Intern</h3>
+            <h4>Revion Solution Pvt. Ltd.</h4>
+            <ul>
+              <li>
+                Developed responsive full-stack web applications using Spring
+                Boot and React
+              </li>
+              <li>
+                Implemented RESTful APIs and optimized backend performance
+              </li>
+              <li>Integrated third-party services and payment gateways</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Jan 2023 - June 2023</div>
+          <div class="timeline-content">
+            <h3>Intern</h3>
+            <h4>Cloud Soft Technology</h4>
+            <ul>
+              <li>
+                Supported backend development for enterprise-level applications
+              </li>
+              <li>Managed MySQL databases and optimized SQL queries</li>
+              <li>Implemented authentication and authorization systems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="section-header">
+        <h2>My <span>Projects</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="projects-container">
+        <div class="project-card">
+          <div class="project-header">
+            <i class="fas fa-comments"></i>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Forum Website</h3>
+          <p>
+            A comprehensive platform for users to post and discuss topics in
+            various categories with real-time updates.
+          </p>
+          <div class="project-tech">
+            <span>React</span>
+            <span>Spring Boot</span>
+            <span>MySQL</span>
+          </div>
+          <button class="btn project-detail">View Details</button>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <i class="fas fa-hotel"></i>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Hotel Management System</h3>
+          <p>
+            Desktop application for hotel operations including room booking,
+            inventory management, and billing.
+          </p>
+          <div class="project-tech">
+            <span>Java</span>
+            <span>Swing</span>
+            <span>MySQL</span>
+          </div>
+          <button class="btn project-detail">View Details</button>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <i class="fas fa-gamepad"></i>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Tic-Tac-Toe AI</h3>
+          <p>
+            Web-based game with interactive UI and AI opponent using minimax
+            algorithm.
+          </p>
+          <div class="project-tech">
+            <span>JavaScript</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+          </div>
+          <button class="btn project-detail">View Details</button>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <i class="fas fa-user-md"></i>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Online Doctor Appointment</h3>
+          <p>
+            Web portal for booking doctor consultations, managing schedules, and
+            patient records.
+          </p>
+          <div class="project-tech">
+            <span>PHP</span>
+            <span>JavaScript</span>
+            <span>MySQL</span>
+          </div>
+          <button class="btn project-detail">View Details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="section-header">
+        <h2>Contact <span>Me</span></h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+          <p>
+            Feel free to reach out for collaborations or just a friendly hello
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>kishandev816@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>7370976826</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Hazaribagh, Jharkhand, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/kishan-rana-646659244/"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Kishandev-debug" target="_blank">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://leetcode.com/u/kishandev816/" target="_blank">
+              <i class="fas fa-code"></i>
+              <!-- Generic code icon -->
+            </a>
+            <a
+              href="https://www.hackerrank.com/profile/kishandev816"
+              target="_blank"
+            >
+              <i class="fab fa-hackerrank"></i>
+            </a>
+            <a href="Resume.pdf" download="Resume.pdf" target="_blank">
+              <i class="fas fa-file-download"> </i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form
+            id="contactForm"
+            action="https://formsubmit.co/kishandev816@gmail.com"
+            method="POST"
+          >
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input type="text" name="message" placeholder="Subject" />
+            </div>
+            <div class="form-group">
+              <textarea
+                name="desc"
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="logo">Kishan Kumar Rana</div>
+        <p>Full-Stack Developer & AI/ML Enthusiast</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Kishan Kumar Rana. All Rights Reserved.
+      </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="modal-header">
+          <h3 id="modalTitle"></h3>
+          <div class="modal-tech" id="modalTech"></div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-image">
+            <div class="img-placeholder"></div>
+          </div>
+          <div class="modal-description" id="modalDescription"></div>
+          <div class="modal-features">
+            <h4>Key Features</h4>
+            <ul id="modalFeatures"></ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn primary" id="modalGithub"
+            ><i class="fab fa-github"></i> GitHub</a
+          >
+          <a href="#" class="btn secondary" id="modalLive"
+            ><i class="fas fa-external-link-alt"></i> Live Demo</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn primary">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
